@@ -7,6 +7,8 @@ const work = defineCollection({
     role: z.string(),
     dateStart: z.coerce.date(),
     dateEnd: z.union([z.coerce.date(), z.string()]),
+    // Breaks ties between jobs that start the same year: higher goes first
+    order: z.number().default(0),
   }),
 })
 
