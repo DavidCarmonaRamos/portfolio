@@ -14,7 +14,7 @@ repoUrl: https://github.com/Dilix04/la-placa-perdida
 
 ## Descripción
 
-Web que hace de guía en una yincana sensorial para un 30 cumpleaños. Los jugadores investigan desde el móvil la desaparición de una placa fotográfica en un estudio de 1890, superan pruebas relacionadas con los sentidos y terminan señalando a un sospechoso.
+Web que hace de guía en una yincana sensorial de cumpleaños. Los jugadores investigan desde el móvil la desaparición de una placa fotográfica en un estudio de 1890, superan pruebas relacionadas con los sentidos y terminan señalando a un sospechoso.
 
 ## Funcionalidades
 
