@@ -13,6 +13,18 @@ export const WORK: Page = {
   DESCRIPTION: "Trayectoria profesional, formación académica y conocimientos técnicos.",
 }
 
+// Education, shown on the work page
+export const EDUCATION = [
+  { YEAR: "2026", TITLE: "Confección y publicación de páginas web (605 horas)", CENTER: "MataroIn, Mataró" },
+  { YEAR: "2016", TITLE: "Técnico en Sistemas Microinformáticos y Redes", CENTER: "Thos i Codina, Mataró" },
+]
+
+export const COURSES = [
+  { YEAR: "2025", TITLE: "Ciberseguridad, Big Data y Marketing Digital", CENTER: "Mainjobs" },
+  { YEAR: "2021", TITLE: "Machine Learning con Python", CENTER: "Nanfor" },
+  { YEAR: "2017", TITLE: "Diseño y desarrollo de videojuegos con Game Maker", CENTER: "Deusto Formación" },
+]
+
 // Projects Page
 export const PROJECTS: Page = {
   TITLE: "Proyectos",
