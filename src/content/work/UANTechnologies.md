@@ -6,7 +6,7 @@ dateEnd: "Actualidad"
 order: 1
 ---
 
-Reviso páginas web para asegurar que funcionan bien y que tienen una base de posicionamiento correcta.
+Cuido la calidad de las páginas web, tanto en su funcionamiento como en su posicionamiento.
 
-- Revisión de páginas web para detectar y evitar fallos básicos.
-- Comprobación de que cada web tiene aplicado un SEO básico.
+- Revisión minuciosa de páginas web para detectar fallos y garantizar una experiencia cuidada.
+- Comprobación del SEO de cada web para que esté bien preparada de cara a los buscadores.
