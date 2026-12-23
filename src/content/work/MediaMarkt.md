@@ -2,7 +2,7 @@
 role: "Vendedor de cara al público"
 company: "Media Markt"
 dateStart: "2016"
-dateEnd: "2018"
+dateEnd: "2017"
 ---
 
 Desarrollé funciones de atención al cliente y asesoramiento comercial en el área de tecnología, colaborando en la gestión del punto de venta y garantizando una experiencia de compra satisfactoria.
