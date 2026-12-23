@@ -2,8 +2,7 @@
 title: "Masquerade Eventos"
 summary: "Web corporativa para una empresa de animación y eventos de Granollers (Barcelona)."
 date: "2026"
-# Borrador: no se publica hasta confirmar la autoría y el permiso del cliente.
-draft: true
+draft: false
 tags:
 - Astro
 - HTML
