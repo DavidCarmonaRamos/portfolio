@@ -1,0 +1,21 @@
+---
+import PageLayout from "@layouts/PageLayout.astro"
+import TopLayout from "@layouts/TopLayout.astro"
+import BottomLayout from "@layouts/BottomLayout.astro"
+---
+
+<PageLayout title="Página no encontrada" description="La página que buscas no existe o ha cambiado de dirección.">
+  <TopLayout>
+    <h1 class="animate text-3xl font-semibold text-black dark:text-white mt-2">
+      Página no encontrada
+    </h1>
+  </TopLayout>
+  <BottomLayout>
+    <div class="animate">
+      <p>La página que buscas no existe o ha cambiado de dirección.</p>
+      <a href="/" class="inline-block mt-6 py-3 px-6 rounded bg-black dark:bg-white text-white dark:text-black hover:opacity-80 blend">
+        Volver al inicio
+      </a>
+    </div>
+  </BottomLayout>
+</PageLayout>

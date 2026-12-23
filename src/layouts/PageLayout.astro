@@ -9,9 +9,9 @@ import { SITE } from "@consts"
 ---
 
 <!doctype html>
-<html lang="en">
+<html lang="es">
   <head>
-    <BaseHead title={`${title} | ${SITE.TITLE}`} description={description} />
+    <BaseHead title={title === SITE.TITLE ? title : `${title} | ${SITE.TITLE}`} description={description} />
   </head>
   <body>
     <Header />

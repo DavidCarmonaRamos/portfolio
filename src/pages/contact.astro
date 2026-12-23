@@ -1,0 +1,41 @@
+---
+import PageLayout from "@layouts/PageLayout.astro"
+import TopLayout from "@layouts/TopLayout.astro"
+import BottomLayout from "@layouts/BottomLayout.astro"
+import { CONTACT, SOCIALS } from "@consts"
+---
+
+<PageLayout title={CONTACT.TITLE} description={CONTACT.DESCRIPTION}>
+  <TopLayout>
+    <div class="animate">
+      <h1 class="text-3xl font-semibold text-black dark:text-white mt-2">
+        {CONTACT.TITLE}
+      </h1>
+      <div class="mt-1">
+        {CONTACT.DESCRIPTION}
+      </div>
+    </div>
+  </TopLayout>
+  <BottomLayout>
+    <ul class="animate grid grid-cols-1 sm:grid-cols-2 gap-3">
+      {SOCIALS.map((social) => (
+        <li>
+          <a
+            href={social.HREF}
+            target={social.HREF.startsWith("mailto:") ? undefined : "_blank"}
+            rel="noopener noreferrer"
+            class="group p-4 gap-4 flex items-center border rounded-lg hover:bg-black/5 hover:dark:bg-white/10 border-black/15 dark:border-white/20 blend"
+          >
+            <svg class="size-6 shrink-0 fill-current" aria-hidden="true">
+              <use href={`/social.svg#${social.ICON}`} />
+            </svg>
+            <span class="min-w-0">
+              <span class="block font-semibold text-black dark:text-white">{social.NAME}</span>
+              <span class="block text-sm truncate">{social.TEXT}</span>
+            </span>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </BottomLayout>
+</PageLayout>

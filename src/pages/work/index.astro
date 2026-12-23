@@ -3,7 +3,7 @@ import { getCollection } from "astro:content"
 import PageLayout from "@layouts/PageLayout.astro"
 import TopLayout from "@layouts/TopLayout.astro"
 import BottomLayout from "@layouts/BottomLayout.astro"
-import { WORK } from "@consts"
+import { WORK, EDUCATION, COURSES } from "@consts"
 
 const collection = await getCollection("work")
 
@@ -51,5 +51,22 @@ function formatWorkDate(input: Date | string) {
         ))
       }
     </ul>
+    {[
+      { heading: "Formación", items: EDUCATION },
+      { heading: "Cursos en línea", items: COURSES },
+    ].map((group) => (
+      <section class="animate mt-12">
+        <h2 class="text-2xl font-semibold text-black dark:text-white mb-4">{group.heading}</h2>
+        <ul class="space-y-4">
+          {group.items.map((item) => (
+            <li>
+              <div class="text-sm uppercase">{item.YEAR}</div>
+              <div class="text-black dark:text-white font-semibold">{item.TITLE}</div>
+              <div class="text-sm">{item.CENTER}</div>
+            </li>
+          ))}
+        </ul>
+      </section>
+    ))}
   </BottomLayout>
 </PageLayout>
