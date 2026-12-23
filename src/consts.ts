@@ -19,10 +19,16 @@ export const PROJECTS: Page = {
   DESCRIPTION: "Proyectos personales y profesionales desarrollados con distintas tecnologías.",
 }
 
+// Contact Page
+export const CONTACT: Page = {
+  TITLE: "Contacto",
+  DESCRIPTION: "Escríbeme por correo o encuéntrame en GitHub y LinkedIn.",
+}
+
 // Search Page
 export const SEARCH: Page = {
   TITLE: "Buscar",
-  DESCRIPTION: "Busca proyectos y artículos por palabras clave.",
+  DESCRIPTION: "Busca proyectos por palabras clave.",
 }
 
 export const LINKS: Links = [

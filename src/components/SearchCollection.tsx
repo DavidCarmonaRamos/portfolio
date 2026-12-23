@@ -6,17 +6,16 @@ import { cn } from "@lib/utils"
 import SearchBar from "@components/SearchBar"
 
 type Props = {
-  entry_name: string
   tags: string[]
   data: CollectionEntry<"blog">[] | CollectionEntry<'projects'>[]
 }
 
-export default function SearchCollection({ entry_name, data, tags }: Props) {
+export default function SearchCollection({ data, tags }: Props) {
   const coerced = data.map((entry) => entry as CollectionEntry<'blog'>);
 
   const [query, setQuery] = createSignal("");
   const [filter, setFilter] = createSignal(new Set<string>())
-  const [collection, setCollection] = createSignal<CollectionEntry<'blog'>[]>([])
+  const [collection, setCollection] = createSignal<CollectionEntry<'blog'>[]>(coerced)
   const [descending, setDescending] = createSignal(false);
 
   const fuse = new Fuse(coerced, {
@@ -75,9 +74,9 @@ export default function SearchCollection({ entry_name, data, tags }: Props) {
       <div class="col-span-3 sm:col-span-1">
         <div class="sticky top-24 mt-7">
           {/* Search Bar */}
-          <SearchBar onSearchInput={onSearchInput} query={query} setQuery={setQuery} placeholderText={`Search ${entry_name}`} />
+          <SearchBar onSearchInput={onSearchInput} query={query} setQuery={setQuery} placeholderText="Buscar proyectos" />
           {/* Tag Filters */}
-          <div class="relative flex flex-row justify-between w-full"><p class="text-sm font-semibold uppercase my-4 text-black dark:text-white">Tags</p>
+          <div class="relative flex flex-row justify-between w-full"><p class="text-sm font-semibold uppercase my-4 text-black dark:text-white">Etiquetas</p>
             {filter().size > 0 && (
               <button
                 onClick={clearFilters}
@@ -137,11 +136,11 @@ export default function SearchCollection({ entry_name, data, tags }: Props) {
           {/* Info Bar */}
           <div class='flex justify-between flex-row mb-2'>
             <div class="text-sm uppercase">
-              SHOWING {collection().length} OF {data.length} {entry_name}
+              Mostrando {collection().length} de {data.length} proyectos
             </div>
             <button onClick={toggleDescending} class='flex flex-row gap-1 stroke-neutral-400 dark:stroke-neutral-500 hover:stroke-neutral-600 hover:dark:stroke-neutral-300 text-neutral-400 dark:text-neutral-500 hover:text-neutral-600 hover:dark:text-neutral-300'>
               <div class="text-sm uppercase">
-                {descending() ? "DESCENDING" : "ASCENDING"}
+                {descending() ? "Más antiguos" : "Más recientes"}
               </div>
               <svg
                 class="size-5 left-2 top-[0.45rem]"

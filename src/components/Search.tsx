@@ -34,12 +34,12 @@ export default function Search({ data }: Props) {
 
   return (
     <div class="flex flex-col">
-      <SearchBar onSearchInput={onSearchInput} query={query} setQuery={setQuery} placeholderText="What are you looking for?" />
+      <SearchBar onSearchInput={onSearchInput} query={query} setQuery={setQuery} placeholderText="¿Qué estás buscando?" />
 
       {(query().length >= 2 && results().length >= 1) && (
         <div class="mt-12">
           <div class="text-sm uppercase mb-2">
-            Found {results().length} results for {`'${query()}'`}
+            {results().length} {results().length === 1 ? "resultado" : "resultados"} para {`«${query()}»`}
           </div>
           <ul class="flex flex-col gap-3">
             {results().map(result => (
@@ -49,6 +49,9 @@ export default function Search({ data }: Props) {
             ))}
           </ul>
         </div>
+      )}
+      {(query().length >= 2 && results().length === 0) && (
+        <p class="mt-12">No hay resultados para {`«${query()}»`}.</p>
       )}
     </div>
   )
